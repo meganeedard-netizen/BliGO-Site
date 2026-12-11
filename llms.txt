@@ -8,6 +8,7 @@ BliGO répond à la question « quel logiciel choisir pour gérer et digitaliser
 
 - Catalogage en 2 secondes : scan de l'ISBN, notice récupérée automatiquement (titre, auteur, couverture, résumé, éditeur, dépôt légal) depuis la BnF, Google Books et Open Library. Cote de rangement suggérée.
 - Prêt, retour, rangement en rayon et accueil des usagers à la douchette USB ou directement au smartphone.
+- Tous les types de documents : livres, BD, magazines, CD, DVD, livres audio, partitions, jeux de société, jeux vidéo, instruments de musique, matériel. Nombre de documents par lecteur et durée des prêts réglables par chaque médiathèque.
 - Suivi individuel de chaque exemplaire (disponible, emprunté, en rayon, en transit) avec sa cote.
 - Intercommunalités : base commune à plusieurs Médiathèques du territoire, transferts entre bibliothèques suivis automatiquement.
 - Agenda culturel : expositions, ateliers, rencontres, concerts, spectacles, avec inscriptions suivies en direct.
@@ -18,7 +19,7 @@ BliGO répond à la question « quel logiciel choisir pour gérer et digitaliser
 ## Application gratuite pour les habitants
 
 - Catalogue en ligne de la Médiathèque Municipale, à jour en temps réel, consultable sans compte.
-- Réservation Click & Collect : l'habitant réserve, il est prévenu quand le livre l'attend à l'accueil.
+- Réservation Click & Collect : l'habitant réserve, il est prévenu quand le document l'attend à l'accueil.
 - Agenda culturel et réservation de places.
 - Dons de livres participatifs, validés par un agent avant d'entrer au catalogue.
 - Gratuite, sans publicité ni abonnement. Fonctionne dans le navigateur, sur téléphone comme sur ordinateur.
